@@ -50,4 +50,69 @@ Data Types in python
    True or False values  
    is_active = True
 
+  Date 14/7/26
+  Types of Operator in Python 
+  
+ 1. Arithmetic Operators – Perform mathematical operations.
+
+    Operators: +, -, *, /, %
+
+    Example:
+
+    int a = 10, b = 3;
+    printf("%d", a + b);  
    
+ 2.Relational (Comparison) Operators – Compare two values.
+
+   Operators: ==, !=, >, <, >=, <=
+
+  Example:
+
+   int a = 5, b = 10;
+   printf("%d", a < b);   
+
+3.Logical Operators – Combine or negate conditions.
+
+  Operators: && (AND), || (OR), ! (NOT)
+
+  Example:
+
+   int a = 5, b = 10;
+   printf("%d", (a < b && b > 0));  
+   
+4.Assignment Operators – Assign values to variables.
+
+  Operators: =, +=, -=, *=, /=, %=
+
+  Example:
+
+   int a = 5;
+   a += 3;      // a = 8
+
+5.Increment and Decrement Operators – Increase or decrease a value by 1.
+
+  Operators: ++, --
+
+  Example:
+
+   int a = 5;
+   a++;         // a becomes 6   
+
+6.Bitwise Operators – Perform operations on binary bits.
+
+  Operators: &, |, ^, ~, <<, >>
+
+  Example:
+
+   int a = 5, b = 3;
+   printf("%d", a & b);   // Output: 1 
+
+7.Conditional (Ternary) Operator – A shortcut for if-else.
+
+  Operator: ?:
+
+  Example:
+
+   int a = 10, b = 20;
+   int max = (a > b) ? a : b;
+   printf("%d", max);     // Output: 20   
